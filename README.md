@@ -10,7 +10,8 @@
 
 - 🎓 Estudante de tecnologia, aprendendo construindo projetos reais
 - 🌦️ Atualmente trabalhando no **Portal Clima**, um projeto de extensão universitária (API em NestJS + front em React)
-- 🔐 Interessado em back-end, bancos de dados e segurança de aplicações
+- 🛡️ Estudando **cibersegurança**: segurança de aplicações, pentest em laboratório e CTFs
+- 🔐 Interessado em back-end, bancos de dados e em como proteger APIs
 - 🌱 Estudando agora: autenticação, sessões, rate limiting e boas práticas de API
 - 📫 Fale comigo: <!-- TODO: coloque aqui seu LinkedIn ou outro contato -->
 
@@ -20,7 +21,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,nestjs,react,vite,tailwind&perline=9" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,nodejs,nestjs,react,vite,tailwind&perline=10" />
   </a>
 </p>
 
@@ -28,8 +29,15 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,prisma,docker,jest,git,github,vscode,windows,obsidian&perline=9" />
+    <img src="https://skillicons.dev/icons?i=postgres,prisma,docker,jest,git,github,vscode,windows,linux,kali,obsidian&perline=11" />
   </a>
+</p>
+
+### 🤖 IA no dia a dia
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-1a1b27?style=for-the-badge&logo=claude&logoColor=D97757" />
 </p>
 
 ---
@@ -37,8 +45,8 @@
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mATHxa&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mATHxa&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mATHxa&theme=tokyonight" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mATHxa&theme=tokyonight" />
 </p>
 
 <p align="center">
