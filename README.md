@@ -13,7 +13,7 @@
 - 🛡️ Estudando **cibersegurança**: segurança de aplicações, pentest em laboratório e CTFs
 - 🔐 Interessado em back-end, bancos de dados e em como proteger APIs
 - 🌱 Estudando agora: autenticação, sessões, rate limiting e boas práticas de API
-- 📫 Fale comigo: <!-- TODO: coloque aqui seu LinkedIn ou outro contato -->
+- 📫 Fale comigo: [<!-- TODO: coloque aqui seu LinkedIn ou outro contato -->](https://www.linkedin.com/in/mateussilvads/)
 
 ---
 
